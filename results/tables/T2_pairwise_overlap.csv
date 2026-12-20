@@ -1,0 +1,16 @@
+A,B,shared_columns,exact_A_in_B,exact_B_in_A,distinct_A,distinct_B,shared_distinct,A_in_B,B_in_A,jaccard,note
+chethuhn/network-intrusion-dataset,dhoogla/cicddos2019,67,2.1119739097548638e-05,0.00010547772825503042,1981784.0,324410.0,315.0,0.00015894769561163074,0.0009709934958848371,0.000136607341495369,
+chethuhn/network-intrusion-dataset,dhoogla/cicids2017,67,0.0303038786646431,0.03030981852623119,1981784.0,1981735.0,1974053.0,0.9960989694134174,0.996123598765728,0.9922526949442715,
+chethuhn/network-intrusion-dataset,mowafaqalzboon/ddos-attack-sdn,0,,,,,,,,,fewer than 20 shared columns
+chethuhn/network-intrusion-dataset,solarmainframe/ids-intrusion-csv,27,0.027827685841870238,0.026430783854618216,1355927.0,1428573.0,28889.0,0.021305719260697662,0.02022227775549447,0.01048370034812606,
+chethuhn/network-intrusion-dataset,syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,0,,,,,,,,,fewer than 20 shared columns
+dhoogla/cicddos2019,dhoogla/cicids2017,77,3.582286310651093e-05,6.732389751507495e-06,336026.0,2173675.0,18.0,5.356728348401612e-05,8.280906759290143e-06,7.172220555345038e-06,
+dhoogla/cicddos2019,mowafaqalzboon/ddos-attack-sdn,0,,,,,,,,,fewer than 20 shared columns
+dhoogla/cicddos2019,solarmainframe/ids-intrusion-csv,29,0.0006941045360146232,0.0001554956563434484,269000.0,1439940.0,368.0,0.0013680297397769517,0.00025556620414739505,0.00021538454334965105,
+dhoogla/cicddos2019,syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,0,,,,,,,,,fewer than 20 shared columns
+dhoogla/cicids2017,mowafaqalzboon/ddos-attack-sdn,0,,,,,,,,,fewer than 20 shared columns
+dhoogla/cicids2017,solarmainframe/ids-intrusion-csv,29,0.008699707058950411,0.008645186789931564,1444470.0,1439940.0,17576.0,0.012167784723808733,0.012206064141561454,0.006130804922782414,
+dhoogla/cicids2017,syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,0,,,,,,,,,fewer than 20 shared columns
+mowafaqalzboon/ddos-attack-sdn,solarmainframe/ids-intrusion-csv,0,,,,,,,,,fewer than 20 shared columns
+mowafaqalzboon/ddos-attack-sdn,syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,11,,,,,,,,,fewer than 20 shared columns
+solarmainframe/ids-intrusion-csv,syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,0,,,,,,,,,fewer than 20 shared columns

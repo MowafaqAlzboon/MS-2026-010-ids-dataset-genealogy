@@ -1,0 +1,7 @@
+dataset,files,rows_read,capped,feature_columns,has_binary_label,attack_share,duplicate_row_share
+solarmainframe/ids-intrusion-csv,10,3000000,True,77,True,0.3128456666666667,0.411366
+syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos,1,3000000,True,13,True,0.45470866666666665,0.14206433333333335
+chethuhn/network-intrusion-dataset,8,2830743,False,77,True,0.19699633629757277,0.23184513747804025
+mowafaqalzboon/ddos-attack-sdn,1,104345,False,19,True,0.3908572523839187,0.0537927068858115
+dhoogla/cicids2017,8,2313810,False,77,True,0.1454276712435334,0.06056460988585921
+dhoogla/cicddos2019,17,431371,False,77,True,0.7732091401600942,0.22102783914542234

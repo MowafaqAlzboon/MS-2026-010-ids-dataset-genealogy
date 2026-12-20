@@ -1,0 +1,15 @@
+{
+ "cap": 3000000,
+ "min_cols": 20,
+ "sig": 4,
+ "seed": 2026,
+ "datasets": [
+  "chethuhn/network-intrusion-dataset",
+  "dhoogla/cicddos2019",
+  "dhoogla/cicids2017",
+  "mowafaqalzboon/ddos-attack-sdn",
+  "solarmainframe/ids-intrusion-csv",
+  "syaifuddin/iot-dh-dataset-iot-honeypot-traffic-for-ddos"
+ ],
+ "minutes": 21.5
+}
